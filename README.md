@@ -97,6 +97,7 @@ The focus is on AI governance practice: what regulated firms, healthcare operato
 
 - [Langfuse](https://langfuse.com/) - Open-source LLM observability. Tracing, evaluations, and prompt management.
 - [Helicone](https://helicone.ai/) - LLM observability platform with caching, rate limiting, and usage analytics.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Apache-2.0 command-line tool that checks signatures and integrity of AI evidence archives locally. Reviewers can verify an exported archive without access to the originating service.
 - [PostHog LLM Observability](https://posthog.com/docs/ai-engineering/observability) - LLM observability inside the broader PostHog product analytics platform.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source LLM tracing and evaluation. Strong on retrieval-augmented generation debugging and multi-turn conversation traces.
 - [Weights & Biases Weave](https://weave-docs.wandb.ai/) - LLM tracing and evaluation built into the W&B platform. Tracks prompts, responses, and model lineage across experiments.
